@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+    <main>
+
+        <form action="">
+            <fieldset>
+                <legend>Preencha os campos abaixos</legend>
+                <div>
+                    <!--label -->
+                    <label for="nome">Nome:</label>
+                    <input type="text" name="nome" id="nome" placeholder="Digite o seu nome">
+                </div>  
+                <div>
+                    <label for="email">E-mail:</label>
+                    <input type="email" name="email" id="email" placeholder="exemplo@email.com">
+                </div>
+                <div>
+                    <label for="senha">Senha:</label>
+                    <input type="password" name="senha" id="senha" placeholder="Digite sua Senha">
+                </div>
+                <div>
+                    <label for="data">Data de Nascimento:</label>
+                    <input type="date" name="data" id="data">
+                </div>
+                <div>
+                    <label for="nome_Mae">Nome da Mãe</label>
+                    <input type="text" name="nome_Mae" id="nome_Mae" placeholder="Digite o nome da sua mãe ">
+                </div>
+                <div>
+                    <label for="estado">Estado</label>
+                    <select name="estado" id="estado">
+                        <option value="AC">AC</option>
+                        <option value="RJ">RJ</option>
+                        <option value="SP">SP</option>
+                        <option value="ES">ES</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="tamanho">Tamanho da Roupa:</label>
+                    <select name="tamanho" id="tamanho">
+                        <option value="P">P</option>
+                        <option value="M">M</option>
+                        <option value="G">G</option>
+                        <option value="GG">GG</option>
+                    </select>
+                </div>
+            </fieldset>
+                <!--CHECKBOX-->
+                <fieldset>
+                    <legend>Monte o seu açai:</legend>
+                    <input type="checkbox" name="leitePo" id="leitePo">
+                    <label for="leitePo">Leite em pó</label>
+
+                    <input type="checkbox" name="granulado" id="granulado">
+                    <label for="granulado">Granulado</label>
+
+                    <input type="checkbox" name="ciente" id="ciente">
+                    <label for="ciente">Estou ciente dos dados Cadastrados</label>
+
+                    <legend>Selecione o que você deseja:</legend>
+                    <div>
+                        <input type="checkbox" name="" id="">
+                        <label for="">Ligar a câmera</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="" id="">
+                        <label for="">Ligar o microfone</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="" id="">
+                        <label for="">ter acasso ao chat</label>
+                    </div>                   
+
+                </fieldset>
+                <fieldset>
+                    <legend>Selecione seu genero</legend>
+                    <input type="radio" name="genero" id="masculino">
+                    <label for="masculino">Masculino</label>
+
+                    <input type="radio" name="genero" id="feminino">
+                    <label for="feminino">Feminino</label>
+
+                    <input type="radio" name="genero" id="naoInformar">
+                    <label for="naoInformar">Prefiro não informar</label>
+                </fieldset>
+                        
+
+        </form>
+    </main>
+</body>
+</html>
